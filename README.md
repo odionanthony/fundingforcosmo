@@ -1,4 +1,4 @@
-CosmoFund Decentralized Crowdfunding Smart Contract
+## CosmoFund Decentralized Crowdfunding Smart Contract
 
 ## Summary
 This CosmoFund smart contract and documentation.  
